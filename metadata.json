@@ -1,0 +1,8 @@
+{
+  "name": "Remix IKI STARTUP",
+  "description": "منصة المواكبة الرقمية الشاملة لرواد الأعمال والمشاريع الناشئة - الريادة، التأسيس، النمو",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

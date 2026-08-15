@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <script>
+      (function() {
+        try {
+          if (typeof window !== 'undefined') {
+            var _nativeFetch = window.fetch ? window.fetch.bind(window) : null;
+            var _customFetch = _nativeFetch;
+            Object.defineProperty(window, 'fetch', {
+              get: function() {
+                return _customFetch;
+              },
+              set: function(fn) {
+                _customFetch = fn;
+              },
+              configurable: true,
+              enumerable: true
+            });
+          }
+        } catch (e) {
+          // Graceful fallback
+        }
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IKI STARTUP | منصة المواكبة الرقمية للمشاريع الناشئة</title>
+    <meta name="description" content="منصة المواكبة الرقمية الشاملة لرواد الأعمال والمشاريع الناشئة - الريادة، التأسيس، النمو" />
+    <meta property="og:title" content="IKI STARTUP | منصة المواكبة الرقمية للمشاريع الناشئة" />
+    <meta property="og:description" content="من الفكرة إلى إطلاق مشروعك الناشئ بسرعة وثقة. مواكبة احترافية لرواد الأعمال الشباب." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-slate-950 text-slate-100 font-['Tajawal',sans-serif] antialiased selection:bg-orange-500 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
